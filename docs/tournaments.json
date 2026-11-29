@@ -1,48 +1,9 @@
 {
-  "fetched_at": "2026-11-27T11:01+05:30",
+  "fetched_at": "2026-11-29T10:31+05:30",
   "source": "Playo community events, Bengaluru",
   "source_url": "https://playo.co/experiences/bangalore/event/badminton",
-  "truncated": false,
+  "truncated": true,
   "events": [
-    {
-      "id": "9ddbccd7-ef5d-431b-b8bf-045aaef28976",
-      "name": "Ace Smashfest 2026",
-      "venue": "Ace Sports Academy",
-      "date": "2026-11-28",
-      "end_date": "2026-11-28",
-      "date_label": "28th November 2026",
-      "timing": "",
-      "summary": "About the Event Ace Sports Academy presents Ace Smashfest 2026, a competitive badminton tournament designed exclusively for intermediate-level players. Scheduled for Saturday, 28th November 2026, at Ace Sports Academy in Kothanur...",
-      "entry_fee": "Men's Singles: Entry Fee 400 | Winner Prize 2,000 + Trophies\nMen's Doubles: Entry Fee 700 | Winner Prize 3,000 + Trophies\nWomen's Doubles: Entry Fee 600 | Winner Prize 2,000 + Trophies\nMixed Doubles: Entry Fee 700 | Winner Prize 3,000 + Trophies",
-      "url": "https://playo.co/experience-details/ace-smashfest-2026-bengaluru-2026-11-28",
-      "register_url": "https://playo.co/activity?source=app&activityId=6b06b2f4e80961a28b3ac73e"
-    },
-    {
-      "id": "90cda57d-b587-4758-915f-3135c88ed275",
-      "name": "PJ Sports Badminton Tournament 2026",
-      "venue": "PJ Sports",
-      "date": "2026-11-29",
-      "end_date": "2026-11-29",
-      "date_label": "29th November 2026",
-      "timing": "10 AM onwards",
-      "summary": "Get ready for an exciting badminton tournament exclusively for PJ Sports members and all other players! Participate in Men's Singles and Doubles categories, showcase your skills, and compete for exciting prizes. Enjoy a day of competitive...",
-      "entry_fee": "",
-      "url": "https://playo.co/experience-details/pj-sports-badminton-tournament-2026-bengaluru-2026-11-29",
-      "register_url": "https://playo.co/activity?source=app&activityId=6af71be65f42694cc3da7735"
-    },
-    {
-      "id": "61f7858c-8c49-4799-8013-0d3393f40b95",
-      "name": "SFL Badminton Tournament - Bengaluru",
-      "venue": "Orchid Sports Academy",
-      "date": "2026-11-29",
-      "end_date": "2026-11-29",
-      "date_label": "29th November 2026",
-      "timing": "10 AM onwards",
-      "summary": "Get ready for an action-packed day of badminton at the SFL Badminton Tournament, Bengaluru! Featuring Junior, Open and Veterans categories, the tournament offers players an opportunity to compete across multiple divisions and showcase...",
-      "entry_fee": "",
-      "url": "https://playo.co/experience-details/sfl-badminton-tournament-bengaluru-bengaluru-2026-11-29",
-      "register_url": "https://playo.co/activity?source=app&activityId=6afedd2d46fd0134fa9aec50"
-    },
     {
       "id": "4345cfc3-48be-4371-9648-dddbdb2636c1",
       "name": "Black Feather All India Junior's and Sub-Juniors Championship 2026",
