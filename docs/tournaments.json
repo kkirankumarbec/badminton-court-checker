@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-11-29T10:31+05:30",
+  "fetched_at": "2026-12-01T10:01+05:30",
   "source": "Playo community events, Bengaluru",
   "source_url": "https://playo.co/experiences/bangalore/event/badminton",
-  "truncated": true,
+  "truncated": false,
   "events": [
     {
       "id": "4345cfc3-48be-4371-9648-dddbdb2636c1",
@@ -83,17 +83,17 @@
       "register_url": null
     },
     {
-      "id": "55c6cef4-0ab0-4782-8cf9-ef12d6ce596f",
-      "name": "Aspirepro Foundation Doubles Badminton Tournament",
-      "venue": "AspirePro Badminton Center, Begur - Hulimavu Road, Raghavendra Layout, Someshwara Layout, Hulimavu, Bengaluru...",
+      "id": "89374d4d-81db-4180-8600-7442076fe15e",
+      "name": "Aspire Pro Foundation Doubles Badminton Tournament",
+      "venue": "Aspire Pro",
       "date": "2026-12-13",
       "end_date": "2026-12-13",
       "date_label": "13th December 2026",
-      "timing": "9 AM - 6 PM",
-      "summary": "Get ready for an exciting doubles badminton tournament at Aspirepro Badminton Center! Compete across Men's Doubles, Women's Doubles, and Mixed Doubles categories in a League-cum-Knockout format. Winners and runners-up will receive cash...",
+      "timing": "",
+      "summary": "About the Event Aspirepro Foundation presents a Doubles Badminton Tournament taking place on Sunday, 13th December 2026, at Aspirepro Badminton Center in Hulimavu, Bengaluru. Open to pairs competing across Men's Doubles, Mixed Doubles, and...",
       "entry_fee": "",
-      "url": "https://playo.co/experience-details/aspirepro-foundation-doubles-badminton-tournament-bengaluru-2026-12-13",
-      "register_url": null
+      "url": "https://playo.co/experience-details/aspire-pro-foundation-doubles-badminton-tournament-bengaluru-2026-12-13",
+      "register_url": "https://playo.co/activity?source=app&activityId=6b0bc4817e1b144ff77a7657"
     }
   ]
 }
