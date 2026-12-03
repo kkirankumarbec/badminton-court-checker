@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T10:01+05:30",
+  "fetched_at": "2026-12-03T09:31+05:30",
   "source": "Playo community events, Bengaluru",
   "source_url": "https://playo.co/experiences/bangalore/event/badminton",
   "truncated": false,
@@ -68,6 +68,19 @@
       "entry_fee": "",
       "url": "https://playo.co/experience-details/aurora-shuttle-fest-40-bengaluru-2026-12-12",
       "register_url": "https://playo.co/activity?source=app&activityId=6aed6545aa793acc161ed3fb"
+    },
+    {
+      "id": "6684d41d-f565-4539-b1bd-52cf6a044433",
+      "name": "Corporate Smash Cup 2026",
+      "venue": "JUST PLAY Badminton Academy",
+      "date": "2026-12-12",
+      "end_date": "2026-12-12",
+      "date_label": "12th December 2026",
+      "timing": "8:30 AM - 7 PM",
+      "summary": "Get ready for an exciting corporate badminton showdown at Corporate Smash Cup 2026! Bring your colleagues together and compete across Singles and Doubles categories in a competitive League + Knockout format. Compete for a total prize pool...",
+      "entry_fee": "Men's Singles: 899\nWomen's Singles: 899\nMen's Doubles: 1,499\nWomen's Doubles: 1,499\nMixed Doubles: 1,499",
+      "url": "https://playo.co/experience-details/corporate-smash-cup-2026-bengaluru-2026-12-12",
+      "register_url": null
     },
     {
       "id": "e04761b2-793c-4e77-9fd5-cf270928a4ea",
