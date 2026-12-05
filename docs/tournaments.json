@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-03T09:31+05:30",
+  "fetched_at": "2026-12-05T09:01+05:30",
   "source": "Playo community events, Bengaluru",
   "source_url": "https://playo.co/experiences/bangalore/event/badminton",
   "truncated": false,
@@ -107,6 +107,19 @@
       "entry_fee": "",
       "url": "https://playo.co/experience-details/aspire-pro-foundation-doubles-badminton-tournament-bengaluru-2026-12-13",
       "register_url": "https://playo.co/activity?source=app&activityId=6b0bc4817e1b144ff77a7657"
+    },
+    {
+      "id": "d305f13e-4fea-4e2e-acbb-b9d18b306777",
+      "name": "Rackets & Shuttles - 1st Edition: Smash After Dark",
+      "venue": "DNA Badminton Arena",
+      "date": "2027-01-16",
+      "end_date": "2027-01-16",
+      "date_label": "16th January 2027",
+      "timing": "5 PM onwards",
+      "summary": "Get ready for an exciting night of competitive badminton at Smash After Dark, the first edition of Rackets & Shuttles! Bring your partner, showcase your skills and compete for a share of the ₹10,000 prize pool. Enjoy an evening of...",
+      "entry_fee": "",
+      "url": "https://playo.co/experience-details/rackets-shuttles-1st-edition:-smash-after-dark-bengaluru-2027-01-16",
+      "register_url": "https://playo.co/activity?source=app&activityId=6afdd80e96f85d9ea96c5de9"
     }
   ]
 }
