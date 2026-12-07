@@ -1,48 +1,9 @@
 {
-  "fetched_at": "2026-12-05T09:01+05:30",
+  "fetched_at": "2026-12-07T08:31+05:30",
   "source": "Playo community events, Bengaluru",
   "source_url": "https://playo.co/experiences/bangalore/event/badminton",
   "truncated": false,
   "events": [
-    {
-      "id": "4345cfc3-48be-4371-9648-dddbdb2636c1",
-      "name": "Black Feather All India Junior's and Sub-Juniors Championship 2026",
-      "venue": "Streamline Sports India",
-      "date": "2026-12-05",
-      "end_date": "2026-12-06",
-      "date_label": "5th & 6th December 2026",
-      "timing": "",
-      "summary": "About the Event Black-Feather presents the All India Junior's and Sub-Juniors Championship 2026, celebrating its 2nd Year Anniversary. Taking place at Streamline Sports India in Ramamurthy Nagar, Bengaluru, on 5th & 6th December 2026, this...",
-      "entry_fee": "",
-      "url": "https://playo.co/experience-details/black-feather-all-india-juniors-and-sub-juniors-championship-2026-bengaluru-5th-6th-december-2026",
-      "register_url": null
-    },
-    {
-      "id": "6e96a3ac-3dfd-4342-b636-e999debe1eae",
-      "name": "Densparq Smashdown",
-      "venue": "Densparq, Kannuru, North Bengaluru – 560077",
-      "date": "2026-12-05",
-      "end_date": "2026-12-06",
-      "date_label": "5th - 6th December 2026",
-      "timing": "10 AM onwards",
-      "summary": "Get ready for an exciting badminton showdown at DENSPARQ! Participate in the Smashdown Badminton Tournament and compete across multiple singles and doubles categories. With a League + Knockout format, cash prizes and trophies up for grabs...",
-      "entry_fee": "",
-      "url": "https://playo.co/experience-details/densparq-smashdown-bengaluru-5th-6th-december-2026",
-      "register_url": "https://playo.co/activity?source=app&activityId=6af473c588360f55b010f7fa"
-    },
-    {
-      "id": "cf34545d-e991-458c-a97b-8317b3e4b402",
-      "name": "LOOP Doubles Open",
-      "venue": "Ananth Kumar Badminton Academy, Bengaluru",
-      "date": "2026-12-06",
-      "end_date": "2026-12-06",
-      "date_label": "6th December 2026",
-      "timing": "10 AM to 7 PM",
-      "summary": "Get ready for an exciting badminton showdown at LOOP Doubles Open! Compete across Men's Doubles Intermediate, Women's Doubles Intermediate and Mixed Doubles Intermediate categories for a total prize pool of 40,000. The tournament will...",
-      "entry_fee": "",
-      "url": "https://playo.co/experience-details/loop-doubles-open-bengaluru-2026-12-06",
-      "register_url": "https://playo.co/activity?source=app&activityId=6af4827ff66c4ea12f639b29"
-    },
     {
       "id": "254f5e9f-1b75-4147-8d70-edd9293583ca",
       "name": "2026 SNN Raj Greenbay Badminton Championship",
