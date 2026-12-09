@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T08:31+05:30",
+  "fetched_at": "2026-12-09T08:01+05:30",
   "source": "Playo community events, Bengaluru",
   "source_url": "https://playo.co/experiences/bangalore/event/badminton",
   "truncated": false,
@@ -68,6 +68,19 @@
       "entry_fee": "",
       "url": "https://playo.co/experience-details/aspire-pro-foundation-doubles-badminton-tournament-bengaluru-2026-12-13",
       "register_url": "https://playo.co/activity?source=app&activityId=6b0bc4817e1b144ff77a7657"
+    },
+    {
+      "id": "821de6c5-d459-4a38-8862-97f49fa34fdb",
+      "name": "The Mighty Founders Badminton Championship",
+      "venue": "Manohar Parrikar Indoor Stadium, Madgaon, Goa",
+      "date": "2027-01-08",
+      "end_date": "2027-01-09",
+      "date_label": "8th - 9th January 2027",
+      "timing": "8 AM onwards",
+      "summary": "Get ready for an exclusive badminton championship designed for CXOs, CFOs, CEOs, founders and entrepreneurs! The Mighty Founders Badminton Championship brings together business leaders for an exciting sporting experience across multiple...",
+      "entry_fee": "",
+      "url": "https://playo.co/experience-details/the-mighty-founders-badminton-championship-goa-8th-9th-january-2027",
+      "register_url": "https://playo.co/activity?source=app&activityId=6b097ef3d0ef09484c61575b"
     },
     {
       "id": "d305f13e-4fea-4e2e-acbb-b9d18b306777",
