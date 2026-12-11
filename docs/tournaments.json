@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-09T08:01+05:30",
+  "fetched_at": "2026-12-11T07:31+05:30",
   "source": "Playo community events, Bengaluru",
   "source_url": "https://playo.co/experiences/bangalore/event/badminton",
   "truncated": false,
@@ -81,6 +81,19 @@
       "entry_fee": "",
       "url": "https://playo.co/experience-details/the-mighty-founders-badminton-championship-goa-8th-9th-january-2027",
       "register_url": "https://playo.co/activity?source=app&activityId=6b097ef3d0ef09484c61575b"
+    },
+    {
+      "id": "ee7d2f3c-5f97-4b8c-a208-84e68af6f3b7",
+      "name": "BK Championship Trophy 2027",
+      "venue": "Sky Sports Arena",
+      "date": "2027-01-10",
+      "end_date": "2027-01-10",
+      "date_label": "10th January 2026",
+      "timing": "10 AM onwards",
+      "summary": "Smash hard, play fair and be a champion at the BK Championship Trophy 2027! Take on the Intermediate Men's Singles, Intermediate+ Men's Doubles, Beginner to Intermediate Doubles or the 70+ Jumbled Doubles category. Compete for cash prizes...",
+      "entry_fee": "",
+      "url": "https://playo.co/experience-details/bk-championship-trophy-2027-bengaluru-2027-01-10",
+      "register_url": null
     },
     {
       "id": "d305f13e-4fea-4e2e-acbb-b9d18b306777",
