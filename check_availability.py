@@ -2,6 +2,7 @@ import json
 import os
 import re
 import smtplib
+import time
 from email.mime.text import MIMEText
 from datetime import datetime, timedelta, timezone
 
@@ -16,6 +17,8 @@ WEEKDAY_HOURS = [19, 20, 21]  # 7 PM, 8 PM, 9 PM slots - shown for Mon-Fri
 WEEKEND_HOURS = [8, 9]        # 8 AM, 9 AM slots - shown for Sat/Sun
 DAYS_AHEAD = 3                # show today + the next 2 days
 ALERT_THRESHOLD = 2           # courts remaining that triggers an alert
+FETCH_ATTEMPTS = 3            # tries per day when Playo has a brief server error
+FETCH_RETRY_WAIT_SECONDS = 5  # wait before retry 1 (doubles before retry 2)
 
 VENUE_LAT = 12.852            # approximate, Doddathoguru area
 VENUE_LON = 77.664
@@ -71,12 +74,30 @@ def send_email(subject, body, owner_only=False):
 
 
 def fetch_availability(date_str):
+    """Fetch one day's court info from Playo's public availability API.
+
+    Playo occasionally answers with a brief server error (for example a 502 on
+    16 Dec 2026). Those, plus timeouts and dropped connections, get two more
+    tries, spaced out. Anything else, including a 4xx refusal, fails at once.
+    """
     url = (
         "https://api.playo.io/booking-lab-public/availability/v1/"
         f"{VENUE_ID}/{SPORT_ID}/{date_str}"
     )
-    resp = requests.get(url, headers={"User-Agent": "Mozilla/5.0"}, timeout=20)
-    resp.raise_for_status()
+    for attempt in range(1, FETCH_ATTEMPTS + 1):
+        try:
+            resp = requests.get(url, headers={"User-Agent": "Mozilla/5.0"}, timeout=20)
+            resp.raise_for_status()
+            break
+        except (requests.ConnectionError, requests.Timeout, requests.HTTPError) as exc:
+            status = getattr(exc.response, "status_code", None)
+            temporary = status is None or status >= 500
+            if not temporary or attempt == FETCH_ATTEMPTS:
+                raise
+            wait = FETCH_RETRY_WAIT_SECONDS * attempt
+            print(f"Playo request for {date_str} failed ({status or type(exc).__name__}), "
+                  f"retrying in {wait}s (attempt {attempt + 1} of {FETCH_ATTEMPTS})")
+            time.sleep(wait)
     data = resp.json()
     if data.get("requestStatus") != 1:
         raise RuntimeError(f"Unexpected API response: {data}")
