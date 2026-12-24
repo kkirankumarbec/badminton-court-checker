@@ -1,9 +1,22 @@
 {
-  "fetched_at": "2026-12-23T04:31+05:30",
+  "fetched_at": "2026-12-25T04:01+05:30",
   "source": "Playo community events, Bengaluru",
   "source_url": "https://playo.co/experiences/bangalore/event/badminton",
   "truncated": false,
   "events": [
+    {
+      "id": "e84836be-f629-4ff4-8d74-106eedca8f16",
+      "name": "Hustlers Premier Leagues 2027",
+      "venue": "- Badminton: Simply Sports, Football: CULT, Bellandur, Volleyball: Hoops / Decathlon, Sarjapur",
+      "date": "2027-01-09",
+      "end_date": "2027-01-10",
+      "date_label": "9th - 10th January 2027",
+      "timing": "8:30 AM onwards",
+      "summary": "Get ready for two action-packed days of sporting excitement at HUSTLERS PREMIER LEAGUES 2027! Compete across Badminton, Football and Volleyball, showcase your skills, challenge fellow athletes and battle for the championship. Bring your...",
+      "entry_fee": "BADMINTON\n- Individual Registration: 699/player\n- Team Registration: 3,299/team (5 members)\n\nFOOTBALL\n- Individual Registration: 699/player\n- Team Registration: 4,699/team\n\nVOLLEYBALL\n- Individual Registration: 799/player\n- Team Registration: 4,699/team",
+      "url": "https://playo.co/experience-details/hustlers-premier-leagues-2027-bengaluru-9th-10th-january-2027",
+      "register_url": "https://playo.co/activity?source=app&activityId=6b2cbd6ca793f43372f9e091"
+    },
     {
       "id": "ee7d2f3c-5f97-4b8c-a208-84e68af6f3b7",
       "name": "BK Championship Trophy 2027",
@@ -15,6 +28,19 @@
       "summary": "Smash hard, play fair and be a champion at the BK Championship Trophy 2027! Take on the Intermediate Men's Singles, Intermediate+ Men's Doubles, Beginner to Intermediate Doubles or the 70+ Jumbled Doubles category. Compete for cash prizes...",
       "entry_fee": "",
       "url": "https://playo.co/experience-details/bk-championship-trophy-2027-bengaluru-2027-01-10",
+      "register_url": null
+    },
+    {
+      "id": "524d43e6-74e6-465d-8067-87868ca42dd8",
+      "name": "Rally X Badminton Championship",
+      "venue": "Energia Sports",
+      "date": "2027-01-10",
+      "end_date": "2027-01-10",
+      "date_label": "10th January 2027",
+      "timing": "8 AM onwards",
+      "summary": "Smash the court at the Rally X Badminton Championship 2027! One court, five categories and endless action, with Men's and Women's Singles, Men's and Women's Doubles and Mixed Doubles. Compete for cash prizes of up to 10,000 plus trophies...",
+      "entry_fee": "Men's Singles: 1,000\nWomen's Singles: 1,000\nMen's Doubles: 2,000 per team\nWomen's Doubles: 2,000 per team\nMixed Doubles: 2,000 per team",
+      "url": "https://playo.co/experience-details/rally-x-badminton-championship-bengaluru-2027-01-10",
       "register_url": null
     },
     {
