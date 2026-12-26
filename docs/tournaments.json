@@ -1,9 +1,22 @@
 {
-  "fetched_at": "2026-12-25T04:01+05:30",
+  "fetched_at": "2026-12-27T03:31+05:30",
   "source": "Playo community events, Bengaluru",
   "source_url": "https://playo.co/experiences/bangalore/event/badminton",
   "truncated": false,
   "events": [
+    {
+      "id": "149a825d-7d30-44a5-9a54-4da884a17b66",
+      "name": "E-City Badminton Tournament 2027",
+      "venue": "Aero Smaash Badminton Centre, Neeladri Road, Electronic City, Bengaluru",
+      "date": "2027-01-09",
+      "end_date": "2027-01-09",
+      "date_label": "9th January 2027",
+      "timing": "9 AM onwards",
+      "summary": "Get ready for an exciting day of badminton at the E-City Badminton Tournament 2027! Open to players across Bengaluru, this tournament brings together badminton enthusiasts of different skill levels to compete, connect and showcase their...",
+      "entry_fee": "",
+      "url": "https://playo.co/experience-details/e-city-badminton-tournament-2027-bengaluru-2027-01-09",
+      "register_url": "https://playo.co/activity?source=app&activityId=6b2e5cf94575cb4e013178d7"
+    },
     {
       "id": "e84836be-f629-4ff4-8d74-106eedca8f16",
       "name": "Hustlers Premier Leagues 2027",
