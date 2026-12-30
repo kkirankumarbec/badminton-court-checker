@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T03:01+05:30",
+  "fetched_at": "2026-12-31T02:31+05:30",
   "source": "Playo community events, Bengaluru",
   "source_url": "https://playo.co/experiences/bangalore/event/badminton",
   "truncated": false,
@@ -68,6 +68,19 @@
       "entry_fee": "",
       "url": "https://playo.co/experience-details/rackets-shuttles-1st-edition:-smash-after-dark-bengaluru-2027-01-16",
       "register_url": "https://playo.co/activity?source=app&activityId=6afdd80e96f85d9ea96c5de9"
+    },
+    {
+      "id": "f58ec5f7-5e02-4bd6-9c14-4d9084c9f8d9",
+      "name": "Shuttle Showdown 2027",
+      "venue": "Simply Sport Badminton Academy",
+      "date": "2027-01-31",
+      "end_date": "2027-01-31",
+      "date_label": "31st January 2027",
+      "timing": "11 AM onwards",
+      "summary": "Get ready for an exciting day of badminton, competition and sporting spirit! Join us for Shuttle Showdown, an Open badminton tournament welcoming player to compete across four categories. Bring your game, challenge your opponents and...",
+      "entry_fee": "",
+      "url": "https://playo.co/experience-details/shuttle-showdown-2027-bengaluru-2027-01-31",
+      "register_url": "https://playo.co/activity?source=app&activityId=6b34f1a50088894150a7d5fd"
     }
   ]
 }
